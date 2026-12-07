@@ -1,0 +1,6 @@
+runs/**/weights/epoch*.pt
+runs/**/weights/last.pt
+*.onnx
+*.cache
+__pycache__/
+.ipynb_checkpoints/

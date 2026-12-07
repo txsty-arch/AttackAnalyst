@@ -1,0 +1,55 @@
+# YOLO-Datensatz
+# Diese Datei wird aus classes.txt erzeugt, Reihenfolge = Klassennummer. Namen nur in classes.txt ändern.
+# Gruppen (Key Defenses, dorfprägend, ...) und Größen stehen in gruppen.yaml, NICHT hier.
+# ACHTUNG: Reihenfolge und Nummern nach dem Labeln NICHT mehr ändern, neue Klassen nur unten anhängen.
+# Ordner heißen images/labels, weil Ultralytics die Labels über "/images/" -> "/labels/" findet
+train: images/train
+val: images/val
+names:
+  0: monolith
+  1: revenge_tower
+  2: hot_candle
+  3: hero_hunter
+  4: cake_a_pult
+  5: spell_tower_rage
+  6: spell_tower_poison
+  7: spell_tower_invisibility
+  8: feuerspeier
+  9: super_magierturm
+  10: multi_gear_turm
+  11: rathaus
+  12: clanburg
+  13: kanone
+  14: bogenschuetzenturm
+  15: minenwerfer
+  16: luftabwehr
+  17: magierturm
+  18: luftfeger
+  19: bombenturm
+  20: x_bogen
+  21: inferno_turm
+  22: adlerartillerie
+  23: streukatapult
+  24: multi_archer_turm
+  25: ricochet_kanone
+  26: bauhuette
+  27: spielfeldecke
+  28: mauer
+  29: goldmine
+  30: elixiersammler
+  31: dunkelelixier_bohrer
+  32: goldlager
+  33: elixierlager
+  34: dunkelelixierlager
+  35: armeelager
+  36: kaserne
+  37: dunkle_kaserne
+  38: zauberfabrik
+  39: dunkle_zauberfabrik
+  40: Labor
+  41: werkstatt
+  42: haustierhaus
+  43: schmiede
+  44: heldenhalle
+  45: helper_hut
+  46: otto_huette

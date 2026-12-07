@@ -1,0 +1,1374 @@
+{
+  "version": "4.1.0",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "multi_gear_turm",
+      "score": 0.9530483484268188,
+      "points": [
+        [
+          1498.2995681762695,
+          577.2574195861816
+        ],
+        [
+          1662.1963989257813,
+          577.2574195861816
+        ],
+        [
+          1662.1963989257813,
+          785.9775627136231
+        ],
+        [
+          1498.2995681762695,
+          785.9775627136231
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "streukatapult",
+      "score": 0.9493043422698975,
+      "points": [
+        [
+          556.7286003112794,
+          458.96276321411136
+        ],
+        [
+          730.29506149292,
+          458.96276321411136
+        ],
+        [
+          730.29506149292,
+          600.528694152832
+        ],
+        [
+          556.7286003112794,
+          600.528694152832
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "goldlager",
+      "score": 0.9464291930198669,
+      "points": [
+        [
+          141.12248840332032,
+          535.7971733093262
+        ],
+        [
+          316.3436399459839,
+          535.7971733093262
+        ],
+        [
+          316.3436399459839,
+          673.1689910888672
+        ],
+        [
+          141.12248840332032,
+          673.1689910888672
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "bogenschuetzenturm",
+      "score": 0.94525545835495,
+      "points": [
+        [
+          1647.558359527588,
+          933.0268386840821
+        ],
+        [
+          1777.553949737549,
+          933.0268386840821
+        ],
+        [
+          1777.553949737549,
+          1091.6579360961914
+        ],
+        [
+          1647.558359527588,
+          1091.6579360961914
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "elixierlager",
+      "score": 0.9348186254501343,
+      "points": [
+        [
+          1557.1756645202638,
+          825.5728454589844
+        ],
+        [
+          1730.6638481140137,
+          825.5728454589844
+        ],
+        [
+          1730.6638481140137,
+          970.1953857421876
+        ],
+        [
+          1557.1756645202638,
+          970.1953857421876
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "goldlager",
+      "score": 0.9340194463729858,
+      "points": [
+        [
+          736.6530281066895,
+          171.0867576599121
+        ],
+        [
+          910.045191192627,
+          171.0867576599121
+        ],
+        [
+          910.045191192627,
+          322.8380378723145
+        ],
+        [
+          736.6530281066895,
+          322.8380378723145
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "elixiersammler",
+      "score": 0.9295732975006104,
+      "points": [
+        [
+          1415.5844238281252,
+          1274.71111907959
+        ],
+        [
+          1575.6584381103517,
+          1274.71111907959
+        ],
+        [
+          1575.6584381103517,
+          1419.3206130981446
+        ],
+        [
+          1415.5844238281252,
+          1419.3206130981446
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "feuerspeier",
+      "score": 0.9137848019599915,
+      "points": [
+        [
+          1038.0769271850586,
+          1036.3488189697266
+        ],
+        [
+          1171.8034881591798,
+          1036.3488189697266
+        ],
+        [
+          1171.8034881591798,
+          1165.8022064208985
+        ],
+        [
+          1038.0769271850586,
+          1165.8022064208985
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "x_bogen",
+      "score": 0.9063036441802979,
+      "points": [
+        [
+          717.9842800140382,
+          392.200004196167
+        ],
+        [
+          876.4216403961182,
+          392.200004196167
+        ],
+        [
+          876.4216403961182,
+          531.6991458892822
+        ],
+        [
+          717.9842800140382,
+          531.6991458892822
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "bauhuette",
+      "score": 0.9058229923248291,
+      "points": [
+        [
+          372.78259620666506,
+          655.7057830810547
+        ],
+        [
+          472.4894565582276,
+          655.7057830810547
+        ],
+        [
+          472.4894565582276,
+          761.9702178955079
+        ],
+        [
+          372.78259620666506,
+          761.9702178955079
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "armeelager",
+      "score": 0.9009900689125061,
+      "points": [
+        [
+          1979.5402633666993,
+          816.9863159179688
+        ],
+        [
+          2199.531074523926,
+          816.9863159179688
+        ],
+        [
+          2199.531074523926,
+          973.31396484375
+        ],
+        [
+          1979.5402633666993,
+          973.31396484375
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "x_bogen",
+      "score": 0.8985153436660767,
+      "points": [
+        [
+          1166.892352294922,
+          1007.5033973693849
+        ],
+        [
+          1317.7650970458985,
+          1007.5033973693849
+        ],
+        [
+          1317.7650970458985,
+          1148.0628089904785
+        ],
+        [
+          1166.892352294922,
+          1148.0628089904785
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "luftabwehr",
+      "score": 0.8869965076446533,
+      "points": [
+        [
+          560.4359573364258,
+          210.78484497070315
+        ],
+        [
+          718.9198928833008,
+          210.78484497070315
+        ],
+        [
+          718.9198928833008,
+          402.5498016357422
+        ],
+        [
+          560.4359573364258,
+          402.5498016357422
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "bombenturm",
+      "score": 0.8855849504470825,
+      "points": [
+        [
+          382.22287330627444,
+          101.13699188232422
+        ],
+        [
+          532.5964679718018,
+          101.13699188232422
+        ],
+        [
+          532.5964679718018,
+          263.9348052978516
+        ],
+        [
+          382.22287330627444,
+          263.9348052978516
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "multi_archer_turm",
+      "score": 0.8676133155822754,
+      "points": [
+        [
+          1311.5659034729006,
+          1074.6680465698244
+        ],
+        [
+          1496.8385169982912,
+          1074.6680465698244
+        ],
+        [
+          1496.8385169982912,
+          1260.9624435424805
+        ],
+        [
+          1311.5659034729006,
+          1260.9624435424805
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "helper_hut",
+      "score": 0.8652850389480591,
+      "points": [
+        [
+          1632.576420593262,
+          1116.9264633178711
+        ],
+        [
+          1794.6118103027345,
+          1116.9264633178711
+        ],
+        [
+          1794.6118103027345,
+          1248.5619689941407
+        ],
+        [
+          1632.576420593262,
+          1248.5619689941407
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "multi_archer_turm",
+      "score": 0.8635520935058594,
+      "points": [
+        [
+          1687.8270904541016,
+          509.64319610595703
+        ],
+        [
+          1864.0132415771486,
+          509.64319610595703
+        ],
+        [
+          1864.0132415771486,
+          699.2547363281251
+        ],
+        [
+          1687.8270904541016,
+          699.2547363281251
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "luftabwehr",
+      "score": 0.8574097156524658,
+      "points": [
+        [
+          244.50903139114382,
+          638.4457054138184
+        ],
+        [
+          406.5150833129883,
+          638.4457054138184
+        ],
+        [
+          406.5150833129883,
+          830.3171195983887
+        ],
+        [
+          244.50903139114382,
+          830.3171195983887
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rathaus",
+      "score": 0.854028582572937,
+      "points": [
+        [
+          1140.998908996582,
+          454.38130645751954
+        ],
+        [
+          1325.3128829956056,
+          454.38130645751954
+        ],
+        [
+          1325.3128829956056,
+          657.0166717529297
+        ],
+        [
+          1140.998908996582,
+          657.0166717529297
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "minenwerfer",
+      "score": 0.8522016406059265,
+      "points": [
+        [
+          1794.7842819213868,
+          774.0843269348145
+        ],
+        [
+          1965.2352951049807,
+          774.0843269348145
+        ],
+        [
+          1965.2352951049807,
+          914.5865959167481
+        ],
+        [
+          1794.7842819213868,
+          914.5865959167481
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "spell_tower_rage",
+      "score": 0.8298530578613281,
+      "points": [
+        [
+          1092.886502838135,
+          580.6478828430176
+        ],
+        [
+          1186.942504119873,
+          580.6478828430176
+        ],
+        [
+          1186.942504119873,
+          682.2763275146485
+        ],
+        [
+          1092.886502838135,
+          682.2763275146485
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "luftabwehr",
+      "score": 0.8182860016822815,
+      "points": [
+        [
+          1411.670544433594,
+          895.9676193237306
+        ],
+        [
+          1561.1371627807619,
+          895.9676193237306
+        ],
+        [
+          1561.1371627807619,
+          1087.786587524414
+        ],
+        [
+          1411.670544433594,
+          1087.786587524414
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "ricochet_kanone",
+      "score": 0.8177258968353271,
+      "points": [
+        [
+          903.3383674621582,
+          266.21777114868166
+        ],
+        [
+          1066.997103881836,
+          266.21777114868166
+        ],
+        [
+          1066.997103881836,
+          419.87432785034184
+        ],
+        [
+          903.3383674621582,
+          419.87432785034184
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "bogenschuetzenturm",
+      "score": 0.8054185509681702,
+      "points": [
+        [
+          673.099715423584,
+          12.900016021728517
+        ],
+        [
+          793.2939079284669,
+          12.900016021728517
+        ],
+        [
+          793.2939079284669,
+          175.08843841552735
+        ],
+        [
+          673.099715423584,
+          175.08843841552735
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "inferno_turm",
+      "score": 0.7836276292800903,
+      "points": [
+        [
+          963.8689910888672,
+          642.3938964843751
+        ],
+        [
+          1061.6478744506837,
+          642.3938964843751
+        ],
+        [
+          1061.6478744506837,
+          785.7279876708985
+        ],
+        [
+          963.8689910888672,
+          785.7279876708985
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "inferno_turm",
+      "score": 0.7833677530288696,
+      "points": [
+        [
+          1304.4659957885742,
+          566.8150588989258
+        ],
+        [
+          1422.0493698120117,
+          566.8150588989258
+        ],
+        [
+          1422.0493698120117,
+          719.6063873291016
+        ],
+        [
+          1304.4659957885742,
+          719.6063873291016
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "armeelager",
+      "score": 0.7686259746551514,
+      "points": [
+        [
+          1854.3723129272462,
+          907.3721420288086
+        ],
+        [
+          2074.13611907959,
+          907.3721420288086
+        ],
+        [
+          2074.13611907959,
+          1077.9426589965822
+        ],
+        [
+          1854.3723129272462,
+          1077.9426589965822
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "bauhuette",
+      "score": 0.7587934732437134,
+      "points": [
+        [
+          1030.8992637634278,
+          727.944776916504
+        ],
+        [
+          1132.644211578369,
+          727.944776916504
+        ],
+        [
+          1132.644211578369,
+          837.5850631713868
+        ],
+        [
+          1030.8992637634278,
+          837.5850631713868
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "dunkelelixier_bohrer",
+      "score": 0.7396063208580017,
+      "points": [
+        [
+          1529.349417114258,
+          1194.182398223877
+        ],
+        [
+          1704.1250061035157,
+          1194.182398223877
+        ],
+        [
+          1704.1250061035157,
+          1338.5153114318848
+        ],
+        [
+          1529.349417114258,
+          1338.5153114318848
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "super_magierturm",
+      "score": 0.7252904176712036,
+      "points": [
+        [
+          122.00273094177247,
+          989.6789382934571
+        ],
+        [
+          261.8830192565918,
+          989.6789382934571
+        ],
+        [
+          261.8830192565918,
+          1157.7445724487304
+        ],
+        [
+          122.00273094177247,
+          1157.7445724487304
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "minenwerfer",
+      "score": 0.6942581534385681,
+      "points": [
+        [
+          844.1014114379883,
+          59.74954376220703
+        ],
+        [
+          1006.7261009216309,
+          59.74954376220703
+        ],
+        [
+          1006.7261009216309,
+          198.07413024902345
+        ],
+        [
+          844.1014114379883,
+          198.07413024902345
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "feuerspeier",
+      "score": 0.6843515634536743,
+      "points": [
+        [
+          400.48177299499514,
+          543.4113647460938
+        ],
+        [
+          555.7693084716797,
+          543.4113647460938
+        ],
+        [
+          555.7693084716797,
+          703.1889678955079
+        ],
+        [
+          400.48177299499514,
+          703.1889678955079
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "revenge_tower",
+      "score": 0.6804426908493042,
+      "points": [
+        [
+          556.7412551879883,
+          918.6529861450196
+        ],
+        [
+          717.2622344970704,
+          918.6529861450196
+        ],
+        [
+          717.2622344970704,
+          1067.030241394043
+        ],
+        [
+          556.7412551879883,
+          1067.030241394043
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "x_bogen",
+      "score": 0.6699272394180298,
+      "points": [
+        [
+          111.39338622093202,
+          846.9478454589844
+        ],
+        [
+          278.1502109527588,
+          846.9478454589844
+        ],
+        [
+          278.1502109527588,
+          979.7556884765626
+        ],
+        [
+          111.39338622093202,
+          979.7556884765626
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "bauhuette",
+      "score": 0.6487382650375366,
+      "points": [
+        [
+          902.7069282531738,
+          635.9339080810547
+        ],
+        [
+          991.7685585021973,
+          635.9339080810547
+        ],
+        [
+          991.7685585021973,
+          741.5496826171875
+        ],
+        [
+          902.7069282531738,
+          741.5496826171875
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "streukatapult",
+      "score": 0.6408389210700989,
+      "points": [
+        [
+          1345.575036621094,
+          763.1529922485352
+        ],
+        [
+          1513.75078125,
+          763.1529922485352
+        ],
+        [
+          1513.75078125,
+          911.3804763793946
+        ],
+        [
+          1345.575036621094,
+          911.3804763793946
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "multi_archer_turm",
+      "score": 0.6149722337722778,
+      "points": [
+        [
+          1100.4751235961915,
+          60.11894874572754
+        ],
+        [
+          1253.193392944336,
+          60.11894874572754
+        ],
+        [
+          1253.193392944336,
+          246.39234123229983
+        ],
+        [
+          1100.4751235961915,
+          246.39234123229983
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "luftabwehr",
+      "score": 0.5837679505348206,
+      "points": [
+        [
+          915.5794166564942,
+          1142.6427383422852
+        ],
+        [
+          1060.047228240967,
+          1142.6427383422852
+        ],
+        [
+          1060.047228240967,
+          1290.3901199340821
+        ],
+        [
+          915.5794166564942,
+          1290.3901199340821
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "inferno_turm",
+      "score": 0.5650618076324463,
+      "points": [
+        [
+          1083.3529449462892,
+          404.9561851501465
+        ],
+        [
+          1190.4330322265625,
+          404.9561851501465
+        ],
+        [
+          1190.4330322265625,
+          545.2207511901855
+        ],
+        [
+          1083.3529449462892,
+          545.2207511901855
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "clanburg",
+      "score": 0.5157201886177063,
+      "points": [
+        [
+          1161.9731277465821,
+          681.5726119995118
+        ],
+        [
+          1317.5258285522461,
+          681.5726119995118
+        ],
+        [
+          1317.5258285522461,
+          856.8731826782227
+        ],
+        [
+          1161.9731277465821,
+          856.8731826782227
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "cake_a_pult",
+      "score": 0.49177244305610657,
+      "points": [
+        [
+          875.1673072814942,
+          482.9740219116211
+        ],
+        [
+          1039.3438499450683,
+          482.9740219116211
+        ],
+        [
+          1039.3438499450683,
+          631.0183364868165
+        ],
+        [
+          875.1673072814942,
+          631.0183364868165
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "elixiersammler",
+      "score": 0.36061131954193115,
+      "points": [
+        [
+          1286.9318161010742,
+          848.774974822998
+        ],
+        [
+          1435.2594955444338,
+          848.774974822998
+        ],
+        [
+          1435.2594955444338,
+          990.4866325378418
+        ],
+        [
+          1286.9318161010742,
+          990.4866325378418
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "dunkelelixier_bohrer",
+      "score": 0.3016643524169922,
+      "points": [
+        [
+          1330.2592437744142,
+          1355.5734329223633
+        ],
+        [
+          1472.863787841797,
+          1355.5734329223633
+        ],
+        [
+          1472.863787841797,
+          1448.6942779541016
+        ],
+        [
+          1330.2592437744142,
+          1448.6942779541016
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "goldmine",
+      "score": null,
+      "points": [
+        [
+          1771.875,
+          716.1666666666667
+        ],
+        [
+          1870.8333333333335,
+          635.9583333333334
+        ],
+        [
+          1962.5,
+          706.7916666666667
+        ],
+        [
+          1866.6666666666667,
+          783.875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "quadrilateral",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "goldmine",
+      "score": null,
+      "points": [
+        [
+          2000.0,
+          738.0416666666667
+        ],
+        [
+          2088.541666666667,
+          801.5833333333334
+        ],
+        [
+          1989.5833333333335,
+          860.9583333333334
+        ],
+        [
+          1903.125,
+          798.4583333333334
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "quadrilateral",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "monolith",
+      "score": null,
+      "points": [
+        [
+          352.50704225352115,
+          1286.6197183098593
+        ],
+        [
+          444.056338028169,
+          1225.3521126760563
+        ],
+        [
+          344.056338028169,
+          1059.8591549295775
+        ],
+        [
+          276.4507042253521,
+          1228.1690140845071
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "quadrilateral",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "heldenhalle",
+      "score": null,
+      "points": [
+        [
+          386.25,
+          548.25
+        ],
+        [
+          503.75,
+          449.5
+        ],
+        [
+          366.25,
+          338.25
+        ],
+        [
+          281.25,
+          457.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "quadrilateral",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "basis005.png",
+  "imageData": null,
+  "imageHeight": 1824,
+  "imageWidth": 2736
+}

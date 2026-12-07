@@ -1,0 +1,135 @@
+# Gruppierung der Erkennungsklassen (Namen wie in data.yaml).
+# Wird vom Programm gelesen, nicht vom Training. Änderungen brauchen kein Neulabeln.
+# Gruppen dürfen andere Gruppen einbinden ("enthaelt").
+
+gruppen:
+  key_defenses:
+    - monolith
+    - revenge_tower
+    - hot_candle
+    - hero_hunter
+    - cake_a_pult
+    - spell_tower_rage
+    - spell_tower_poison
+    - spell_tower_invisibility
+    - feuerspeier
+    - super_magierturm
+    - multi_gear_turm
+
+  crafted_defenses:        # wechseln jede Saison
+    - hot_candle
+    - hero_hunter
+    - cake_a_pult
+
+  spell_towers:
+    - spell_tower_rage
+    - spell_tower_poison
+    - spell_tower_invisibility
+
+  sonstige_verteidigungen:
+    - kanone
+    - bogenschuetzenturm
+    - minenwerfer
+    - luftabwehr
+    - magierturm
+    - luftfeger
+    - bombenturm
+    - x_bogen
+    - inferno_turm
+    - adlerartillerie
+    - streukatapult
+    - multi_archer_turm
+    - ricochet_kanone
+    - bauhuette
+
+  alle_verteidigungen:
+    enthaelt: [key_defenses, sonstige_verteidigungen]
+
+  # Das bestimmt, wie ein Dorf aussieht -> Basisvergleich (Projektplan Abschnitt 9)
+  dorfpraegend:
+    enthaelt: [key_defenses]
+    klassen: [rathaus, clanburg, mauer]
+
+  # Nicht-Verteidigungen, jede Klasse einzeln gelabelt
+  sammler:
+    - goldmine
+    - elixiersammler
+    - dunkelelixier_bohrer
+
+  lager:
+    - goldlager
+    - elixierlager
+    - dunkelelixierlager
+
+  armee_gebaeude:
+    - armeelager
+    - kaserne
+    - dunkle_kaserne
+    - zauberfabrik
+    - dunkle_zauberfabrik
+    - werkstatt
+
+  forschung_und_helden:
+    - Labor
+    - haustierhaus
+    - schmiede
+    - heldenhalle
+
+  sonstige_gebaeude:
+    enthaelt: [sammler, lager, armee_gebaeude, forschung_und_helden]
+    klassen: [helper_hut, otto_huette]
+
+  # Alles, was King und Queen angreifen können (Helden-Simulation)
+  angreifbar:
+    enthaelt: [alle_verteidigungen, sonstige_gebaeude]
+    klassen: [rathaus, clanburg]
+
+# Gebäudegröße in Feldern (für Raster und Helden-Reichweite). Fehlende Klassen: aus Kästchengröße ablesen.
+groessen:
+  monolith: 3
+  revenge_tower: 3
+  hot_candle: 3
+  hero_hunter: 3
+  cake_a_pult: 3
+  spell_tower_rage: 2
+  spell_tower_poison: 2
+  spell_tower_invisibility: 2
+  feuerspeier: 3
+  super_magierturm: 3
+  multi_gear_turm: 3
+  rathaus: 4
+  clanburg: 3
+  kanone: 3
+  bogenschuetzenturm: 3
+  minenwerfer: 3
+  luftabwehr: 3
+  magierturm: 3
+  luftfeger: 2
+  bombenturm: 3
+  x_bogen: 3
+  inferno_turm: 2
+  adlerartillerie: 4
+  streukatapult: 3
+  multi_archer_turm: 3
+  ricochet_kanone: 3
+  bauhuette: 2
+  mauer: 1
+  # Größen der neuen Gebäude aus dem Gedächtnis, NICHT im Spiel geprüft. Vor Verwendung nachmessen.
+  goldmine: 3
+  elixiersammler: 3
+  dunkelelixier_bohrer: 3
+  goldlager: 3
+  elixierlager: 3
+  dunkelelixierlager: 3
+  armeelager: 4
+  kaserne: 3
+  dunkle_kaserne: 3
+  zauberfabrik: 3
+  dunkle_zauberfabrik: 3
+  Labor: 3
+  werkstatt: 3
+  haustierhaus: 3
+  schmiede: 3
+  heldenhalle: 4
+  helper_hut: 4
+  otto_huette: 2
